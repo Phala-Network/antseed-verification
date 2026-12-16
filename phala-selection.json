@@ -6,6 +6,7 @@
     "qwen/qwen3-32b"
   ],
   "aliases": {
+    "deepseek-v4.1-flash": "deepseek/deepseek-flash-latest",
     "deepseek-v4.1-flash-uncensored": "phala/deepseek-flash-uncensored-latest"
   },
   "freeTier": {
