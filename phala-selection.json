@@ -3,6 +3,8 @@
   "maxConcurrency": 200,
   "select": "tee",
   "exclude": [
+    "meta-llama/llama-3.3-70b-instruct",
+    "openai/gpt-oss-120b",
     "qwen/qwen3-32b"
   ],
   "aliases": {
