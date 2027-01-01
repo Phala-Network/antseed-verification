@@ -5,7 +5,9 @@
   "exclude": [
     "meta-llama/llama-3.3-70b-instruct",
     "openai/gpt-oss-120b",
-    "qwen/qwen3-32b"
+    "qwen/qwen3-32b",
+    "qwen/qwen3.6-27b",
+    "z-ai/glm-5.1"
   ],
   "aliases": {
     "deepseek-v4.1-flash": "deepseek/deepseek-flash-latest",
